@@ -1,0 +1,25 @@
+# Environment
+.env
+*.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+venv/
+.venv/
+*.egg-info/
+
+# Playwright
+playwright-report/
+test-results/
+
+# Scraped data (large/sensitive)
+*.json
+
+# Debug files
+*.html
+
+# IDE
+.vscode/
+.idea/

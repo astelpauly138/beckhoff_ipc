@@ -1,0 +1,7 @@
+playwright
+beautifulsoup4
+lxml
+supabase
+python-dotenv
+psycopg2-binary
+requests
